@@ -20,7 +20,5 @@ Mais de 12 anos construindo sistemas de alta escala com **.NET**, **Node.js** e 
 ## Em destaque
 
 - [**cv**](https://github.com/Douglasfeuser/cv) — meu currículo/portfólio em Next.js, publicado no [GitHub Pages](https://douglasfeuser.github.io/cv/).
-- [**api-crud-mentoria**](https://github.com/Douglasfeuser/api-crud-mentoria) — API em C# para controle de uma livraria.
-- [**pokemon-choose-by**](https://github.com/Douglasfeuser/pokemon-choose-by) — montador de time Pokémon aleatório em Vue.
 
 ![Snake](https://raw.githubusercontent.com/Douglasfeuser/Douglasfeuser/output/github-contribution-grid-snake.svg)
